@@ -16,7 +16,7 @@ import java.util.*;
  */
 
 public class MemoryMatchingGame {
-    public static void main(String[] args) {
+     public static void main(String[] args) {
         Scanner keyboard = new Scanner(System.in);
 
         boolean playAgain = true;
